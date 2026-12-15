@@ -1,10 +1,12 @@
+const ASSET_BASE = `${import.meta.env.BASE_URL}src/assets/images`;
+
 export const IMAGES = {
-  ichanQala: '/src/assets/images/khiva_ichan_qala_panorama_1797316725051.jpg',
-  kaltaMinor: '/src/assets/images/khiva_kalta_minor_1797316725069.jpg',
-  jumaMosque: '/src/assets/images/khiva_juma_mosque_1797316723559.jpg',
-  toshHovli: '/src/assets/images/khiva_tosh_hovli_1797316726944.jpg',
-  islamKhoja: '/src/assets/images/khiva_islam_khoja_1797316725849.jpg',
-  ayazKala: '/src/assets/images/khorezm_oasis_citadel_1797316728273.jpg',
+  ichanQala: `${ASSET_BASE}/khiva_ichan_qala_panorama_1797316725051.jpg`,
+  kaltaMinor: `${ASSET_BASE}/khiva_kalta_minor_1797316725069.jpg`,
+  jumaMosque: `${ASSET_BASE}/khiva_juma_mosque_1797316723559.jpg`,
+  toshHovli: `${ASSET_BASE}/khiva_tosh_hovli_1797316726944.jpg`,
+  islamKhoja: `${ASSET_BASE}/khiva_islam_khoja_1797316725849.jpg`,
+  ayazKala: `${ASSET_BASE}/khorezm_oasis_citadel_1797316728273.jpg`,
 } as const;
 
 export interface SectionAnchor {
